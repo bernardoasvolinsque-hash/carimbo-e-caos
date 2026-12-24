@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Baixar Carimbo &amp; Caos</title>
-<meta name="description" content="30 empregos, 2 mãos, zero juízo. Jogo grátis para PC, sozinho ou com amigos.">
+<meta name="description" content="30 empregos, 2 mãos, zero juízo. Jogo grátis para PC e Android, sozinho ou com amigos.">
 <meta property="og:title" content="Carimbo &amp; Caos">
-<meta property="og:description" content="30 empregos, 2 mãos, zero juízo. Baixe grátis para PC.">
+<meta property="og:description" content="30 empregos, 2 mãos, zero juízo. Baixe grátis para PC e Android.">
 <meta property="og:image" content="https://bernardoasvolinsque-hash.github.io/carimbo-e-caos/heroi.jpg">
 <meta property="og:type" content="website">
 <link rel="icon" href="icone.png">
@@ -45,6 +45,13 @@ h2 { font:400 clamp(25px,3.2vw,36px)/1.15 var(--letrao); margin-bottom:28px; tex
 .passos h3 { font-size:21px; margin:8px 0 4px; }
 .aviso { margin-top:36px; max-width:46em; }
 
+.onde ul { list-style:none; padding:0; display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+.onde li { background:var(--balcao); border:1px solid var(--risco); border-radius:12px; padding:26px; display:flex; flex-direction:column; align-items:flex-start; gap:10px; }
+.onde h3 { font:400 23px/1.15 var(--letrao); }
+.onde li p { color:var(--fraco); }
+.onde .baixar { margin-top:auto; font-size:17px; padding:16px 22px; }
+.onde .aviso { color:var(--fraco); }
+
 .amigos .meio { display:grid; grid-template-columns:1fr 1.1fr; gap:48px; align-items:center; }
 .amigos img { border-radius:12px; }
 .amigos p + p { margin-top:14px; }
@@ -60,7 +67,7 @@ footer p { color:var(--fraco); font-size:15px; }
   .topo .meio { min-height:0; padding-block:0 48px; margin-top:-46px; }
   .baixar { width:100%; justify-content:center; padding-inline:16px; }
   section { padding-block:52px; }
-  .cenas, .passos ol, .amigos .meio { grid-template-columns:1fr; }
+  .cenas, .passos ol, .onde ul, .amigos .meio { grid-template-columns:1fr; }
   .cenas .grande { grid-row:auto; }
 }
 @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .baixar { transition:none; } }
@@ -76,7 +83,7 @@ footer p { color:var(--fraco); font-size:15px; }
     <a class="baixar" href="https://github.com/bernardoasvolinsque-hash/carimbo-e-caos/releases/latest/download/CarimboECaos-Instalador.exe">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M6 10l6 6 6-6M4 21h16"/></svg>
       Baixar grátis</a>
-    <p class="miudo"><span id="versao"></span>Windows 10 ou 11 · cerca de 38 MB</p>
+    <p class="miudo"><span id="versao"></span>Windows 10 ou 11 · cerca de 44 MB<br>Também tem para <a href="#onde">Android e VR</a></p>
   </div>
 </header>
 
@@ -92,9 +99,21 @@ footer p { color:var(--fraco); font-size:15px; }
     </div>
   </section>
 
+  <section class="onde" id="onde">
+    <div class="meio">
+      <h2>Onde você vai jogar?</h2>
+      <ul>
+        <li><h3>PC</h3><p>Windows 10 ou 11. Teclado e mouse ou controle de videogame. Atualiza sozinho.</p><a class="baixar" href="https://github.com/bernardoasvolinsque-hash/carimbo-e-caos/releases/latest/download/CarimboECaos-Instalador.exe">Baixar para PC</a></li>
+        <li><h3>Android</h3><p>Android 7 ou mais novo, 64 bits. Baixe, toque no arquivo e deixe instalar. Para atualizar, baixe de novo aqui.</p><a class="baixar" href="https://github.com/bernardoasvolinsque-hash/carimbo-e-caos/releases/latest/download/CarimboECaos.apk">Baixar para Android</a></li>
+        <li><h3>VR no PC</h3><p>Para óculos ligados ao computador. Abra o ZIP e rode o jogo com os óculos já ligados.</p><a class="baixar" href="https://github.com/bernardoasvolinsque-hash/carimbo-e-caos/releases/latest/download/CarimboECaos-VR.zip">Baixar para VR</a></li>
+      </ul>
+      <p class="aviso">As versões de Android e VR são novas e ainda estão em teste. Para jogar junto, todo mundo precisa ter a mesma versão. iPhone ainda não tem.</p>
+    </div>
+  </section>
+
   <section class="passos">
     <div class="meio">
-      <h2>Instala uma vez e pronto</h2>
+      <h2>No PC, instala uma vez e pronto</h2>
       <ol>
         <li><h3>Baixe</h3><p>Clique em Baixar grátis e abra o instalador.</p></li>
         <li><h3>Instale</h3><p>O ícone aparece no seu computador, pronto para jogar.</p></li>
