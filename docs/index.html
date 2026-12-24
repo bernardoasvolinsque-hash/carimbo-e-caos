@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baixar Carimbo &amp; Caos</title>
+<meta name="description" content="13 empregos, 2 mãos, zero juízo. Jogo grátis para PC, sozinho ou com amigos.">
+<meta property="og:title" content="Carimbo &amp; Caos">
+<meta property="og:description" content="13 empregos, 2 mãos, zero juízo. Baixe grátis para PC.">
+<meta property="og:image" content="https://bernardoasvolinsque-hash.github.io/carimbo-e-caos/heroi.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="icone.png">
+<style>
+:root { --tinta:#1d1d22; --balcao:#29292f; --risco:#44444d; --creme:#f2eee5; --fraco:#bdb8ad; --coral:#cf3f2d; --coral2:#e2503c; --mostarda:#e5aa35; --letrao:"Arial Black","Archivo Black",Impact,sans-serif; }
+* { box-sizing:border-box; margin:0; }
+html { scroll-behavior:smooth; }
+body { background:var(--tinta); color:var(--creme); font:17px/1.55 "Segoe UI",system-ui,sans-serif; }
+img { display:block; max-width:100%; height:auto; }
+a { color:var(--mostarda); }
+:focus-visible { outline:3px solid var(--mostarda); outline-offset:4px; }
+.meio { width:min(1120px,100% - 40px); margin-inline:auto; }
+
+.topo { position:relative; overflow:hidden; background:var(--tinta); }
+.topo .foto { position:absolute; inset:0 0 0 auto; width:68%; height:100%; object-fit:cover; object-position:50% 55%; }
+.topo::after { content:""; position:absolute; inset:0; background:linear-gradient(90deg,var(--tinta) 33%,rgba(29,29,34,.72) 52%,rgba(29,29,34,0) 78%); }
+.topo .meio { position:relative; z-index:1; min-height:min(700px,88vh); display:flex; flex-direction:column; justify-content:center; align-items:flex-start; padding-block:56px; }
+h1 { font:400 clamp(34px,5.4vw,62px)/1 var(--letrao); text-transform:uppercase; color:var(--creme); background:var(--coral); border-radius:12px; padding:.34em .42em; transform:rotate(-2.5deg); box-shadow:inset 0 0 0 5px var(--coral),inset 0 0 0 8px var(--creme); }
+.frase { font-size:clamp(21px,2.4vw,27px); font-weight:600; margin:32px 0 6px; }
+.sobre { max-width:25em; color:var(--fraco); margin-bottom:28px; }
+.baixar { display:inline-flex; align-items:center; gap:14px; background:var(--mostarda); color:var(--tinta); font:400 21px/1 var(--letrao); text-decoration:none; padding:21px 32px; border-radius:10px; transition:background .15s; }
+.baixar:hover { background:#f6c257; }
+.baixar svg { width:24px; height:24px; flex:none; }
+.miudo { color:var(--fraco); font-size:15px; margin-top:14px; }
+
+section { padding-block:72px; }
+h2 { font:400 clamp(25px,3.2vw,36px)/1.15 var(--letrao); margin-bottom:28px; text-wrap:balance; }
+.cenas { display:grid; grid-template-columns:2fr 1fr; gap:14px; }
+.cenas img { width:100%; height:100%; aspect-ratio:16/9; object-fit:cover; border-radius:10px; }
+.cenas .grande { grid-row:span 2; }
+
+.passos { background:var(--creme); color:var(--tinta); }
+.passos ol { list-style:none; padding:0; display:grid; grid-template-columns:repeat(3,1fr); gap:36px; counter-reset:p; }
+.passos li { counter-increment:p; border-top:4px solid var(--coral); padding-top:16px; }
+.passos li::before { content:counter(p); font:400 34px/1 var(--letrao); color:var(--coral); }
+.passos h3 { font-size:21px; margin:8px 0 4px; }
+.aviso { margin-top:36px; max-width:46em; }
+
+.amigos .meio { display:grid; grid-template-columns:1fr 1.1fr; gap:48px; align-items:center; }
+.amigos img { border-radius:12px; }
+.amigos p + p { margin-top:14px; }
+
+footer { border-top:1px solid var(--risco); padding-block:40px; }
+footer .meio { display:flex; justify-content:space-between; align-items:center; gap:24px; flex-wrap:wrap; }
+footer .baixar { font-size:17px; padding:16px 24px; }
+footer p { color:var(--fraco); font-size:15px; }
+
+@media (max-width:800px) {
+  .topo .foto { position:static; width:100%; height:auto; aspect-ratio:5/4; }
+  .topo::after { display:none; }
+  .topo .meio { min-height:0; padding-block:0 48px; margin-top:-46px; }
+  .baixar { width:100%; justify-content:center; padding-inline:16px; }
+  section { padding-block:52px; }
+  .cenas, .passos ol, .amigos .meio { grid-template-columns:1fr; }
+  .cenas .grande { grid-row:auto; }
+}
+@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .baixar { transition:none; } }
+</style>
+</head>
+<body>
+<header class="topo">
+  <img class="foto" src="heroi.jpg" width="1080" height="860" alt="Cinco robôs com cabeça de televisão na agência de vagas">
+  <div class="meio">
+    <h1>Carimbo &amp; Caos</h1>
+    <p class="frase">13 empregos. 2 mãos. Zero juízo.</p>
+    <p class="sobre">Escolha uma vaga, atenda robôs com cabeça de TV e tente sobreviver ao turno. Sozinho ou com os amigos.</p>
+    <a class="baixar" href="https://github.com/bernardoasvolinsque-hash/carimbo-e-caos/releases/latest/download/CarimboECaos-Instalador.exe">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M6 10l6 6 6-6M4 21h16"/></svg>
+      Baixar grátis</a>
+    <p class="miudo"><span id="versao"></span>Windows 10 ou 11 · cerca de 38 MB</p>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="meio">
+      <h2>Um dia de trabalho que dá errado do jeito certo</h2>
+      <div class="cenas">
+        <img class="grande" src="cena1.jpg" width="1280" height="720" alt="Oficina: o jogador diante de um carro vermelho">
+        <img src="cena2.jpg" width="1280" height="720" loading="lazy" alt="Correio: cliente robô no guichê e uma melancia no balcão">
+        <img src="cena3.jpg" width="1280" height="720" loading="lazy" alt="O Treinador Tubo comemora o fim do turno">
+      </div>
+    </div>
+  </section>
+
+  <section class="passos">
+    <div class="meio">
+      <h2>Instala uma vez e pronto</h2>
+      <ol>
+        <li><h3>Baixe</h3><p>Clique em Baixar grátis e abra o instalador.</p></li>
+        <li><h3>Instale</h3><p>O ícone aparece no seu computador, pronto para jogar.</p></li>
+        <li><h3>Jogue</h3><p>Quando sai versão nova, o jogo se atualiza sozinho ao abrir.</p></li>
+      </ol>
+      <p class="aviso"><strong>Apareceu um aviso azul do Windows?</strong> É porque este jogo feito em casa não tem assinatura paga. Se você baixou por esta página, clique em <strong>Mais informações</strong> e depois em <strong>Executar assim mesmo</strong>.</p>
+    </div>
+  </section>
+
+  <section class="amigos">
+    <div class="meio">
+      <img src="tv.jpg" width="960" height="720" loading="lazy" alt="A TV com teclado onde se escreve o nome da sala">
+      <div>
+        <h2>Mesmo nome, mesma sala</h2>
+        <p>Vá até a TV <strong>Jogar com amigos</strong>, na central. Todo mundo escreve o mesmo nome e aperta ENTRA.</p>
+        <p>Escolha um nome difícil de adivinhar: quem escrever igual entra também.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="meio">
+    <p>Carimbo &amp; Caos, um jogo feito em casa.</p>
+    <a class="baixar" href="https://github.com/bernardoasvolinsque-hash/carimbo-e-caos/releases/latest/download/CarimboECaos-Instalador.exe">Baixar grátis</a>
+  </div>
+</footer>
+<script>
+fetch("https://api.github.com/repos/bernardoasvolinsque-hash/carimbo-e-caos/releases/latest")
+  .then(r => r.ok ? r.json() : null)
+  .then(d => { if (d && d.tag_name) document.getElementById("versao").textContent = "Versão " + d.tag_name.replace("v", "") + " · "; })
+  .catch(() => {});
+</script>
+</body>
+</html>
